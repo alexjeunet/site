@@ -1,11 +1,249 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <title>Mon site</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecureNet Solutions</title>
+
+<style>
+/* ===== GLOBAL APPLE STYLE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+}
+
+body {
+    background: #0b0b0f;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* NAV */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: rgba(10,10,15,0.6);
+    backdrop-filter: blur(15px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #ddd;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle at top, #1a1a2e, #0b0b0f);
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.hero p {
+    margin-top: 15px;
+    color: #aaa;
+    font-size: 18px;
+}
+
+.btn {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    background: #0071e3;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0a84ff;
+}
+
+/* SECTIONS */
+section {
+    padding: 100px 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* SERVICES */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.08);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about {
+    color: #bbb;
+}
+
+/* CONTACT */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #1a1a1a;
+    color: white;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #666;
+    font-size: 12px;
+}
+</style>
 </head>
+
 <body>
-    <h1>Bienvenue sur mon site !</h1>
-    <p>Mon premier site hébergé avec GitHub Pages.</p>
+
+<header>
+    <h1>SecureNet Solutions</h1>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#about">À propos</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h2>Cybersécurité & Réseaux nouvelle génération</h2>
+        <p>Fibre optique • Firewall • Caméras • Alarmes • WiFi public sécurisé</p>
+        <button class="btn">Demander un devis</button>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2 class="section-title">Nos services</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>🌐 Internet Fibre</h3>
+            <p>Connexion ultra-rapide et stable pour entreprises et particuliers.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔐 Cybersécurité</h3>
+            <p>Protection avancée contre les cyberattaques et intrusions.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧱 Firewall</h3>
+            <p>Sécurisation complète de vos réseaux internes et externes.</p>
+        </div>
+
+        <div class="card">
+            <h3>📡 WiFi Public</h3>
+            <p>Solutions hotspot sécurisées pour entreprises et commerces.</p>
+        </div>
+
+        <div class="card">
+            <h3>📷 Caméras IP</h3>
+            <p>Surveillance intelligente et accessible à distance.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚨 Alarmes</h3>
+            <p>Systèmes d’alarme connectés pour une sécurité totale.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">À propos</h2>
+    <p class="about">
+        SecureNet Solutions est une entreprise spécialisée dans les solutions de télécommunication,
+        cybersécurité et infrastructures réseau. Nous accompagnons les entreprises dans leur transformation
+        digitale avec des technologies fiables, rapides et sécurisées.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <form>
+        <input type="text" placeholder="Nom">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Votre message"></textarea>
+        <button class="btn" type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Topline - Tous droits réservés
+</footer>
+
 </body>
 </html>
